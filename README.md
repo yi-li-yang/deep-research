@@ -1,3 +1,5 @@
+> **This repository has moved.** The `expertise` skill now lives in [yi-li-yang/skills](https://github.com/yi-li-yang/skills/tree/main/plugins/yili-skills/skills/expertise), which holds all my skills in one plugin, with this repository's full history under [`dev/expertise`](https://github.com/yi-li-yang/skills/tree/main/dev/expertise). The skill is now called `expertise`. Install with `/plugin marketplace add yi-li-yang/skills` then `/plugin install yili-skills@yili-skills`. This repository is no longer updated.
+
 # expertise
 
 **Bring Claude up to date on any topic before you start working on it.**
